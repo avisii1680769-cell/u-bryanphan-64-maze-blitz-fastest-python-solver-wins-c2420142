@@ -1,0 +1,52 @@
+{
+  "format": "maze-solver-validation/v1",
+  "python": "3.13.18",
+  "differential": {
+    "cases": 521,
+    "cells": 1605352,
+    "passed": 521,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "reference": "independent tuple-coordinate BFS"
+  },
+  "public_examples": [
+    {
+      "id": "ex1-brief",
+      "passed": true,
+      "wall_seconds": 0.026545
+    },
+    {
+      "id": "ex2-edges",
+      "passed": true,
+      "wall_seconds": 0.020037
+    },
+    {
+      "id": "p1-practice",
+      "passed": true,
+      "wall_seconds": 0.055368
+    }
+  ],
+  "speed_stress": [
+    {
+      "batch": 1,
+      "mazes": 64,
+      "cells": 230400,
+      "wall_seconds": 0.068101,
+      "within_0_75s": true
+    },
+    {
+      "batch": 2,
+      "mazes": 64,
+      "cells": 230400,
+      "wall_seconds": 0.076035,
+      "within_0_75s": true
+    },
+    {
+      "batch": 3,
+      "mazes": 64,
+      "cells": 230400,
+      "wall_seconds": 0.025476,
+      "within_0_75s": true
+    }
+  ]
+}
